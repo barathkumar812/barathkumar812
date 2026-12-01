@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=FF69B4&height=180&section=header&text=Barath%20Kumar&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%" />
+
 
 # Hey there, I'm Barath Kumar 👋
 
@@ -40,7 +40,11 @@
 </td>
 <td width="35%" align="center" valign="middle">
 
-<img src="https://raw.githubusercontent.com/barathkumar812/barathkumar812/main/profile.jpg" width="220" alt="Barath Kumar profile photo" />
+<img
+  src="https://raw.githubusercontent.com/barathkumar812/barathkumar812/main/WhatsApp Image 2026-10-21 at 8.17.10 PM.jpeg"
+  width="400"
+  alt="Barath Kumar profile photo"
+/>
 
 </td>
 </tr>

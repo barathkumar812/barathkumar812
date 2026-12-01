@@ -30,7 +30,7 @@
 
 - 🎓 B.Tech Artificial Intelligence and Data Science
 - 🏫 Sri Krishna College of Engineering and Technology (SKCET), Coimbatore
-- 📊 Interested in Data Analytics and Data Science
+- 📊 Interested in Data Analytics and Machine Learning 
 - 🤖 Exploring Artificial Intelligence and Machine Learning
 - 💻 Currently learning Python, SQL, C++, HTML, CSS and JavaScript
 - 🚀 Building practical projects to improve my skills
@@ -89,6 +89,44 @@ An AI-powered project focused on crowd density monitoring and anomaly detection.
 - 🚨 Anomaly detection concept
 
 ---
+
+<div align="center">
+
+<a href="https://github.com/barathkumar812/week-1-portfolio-assignment">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=barathkumar812&repo=week-1-portfolio-assignment&theme=radical&title_color=ff69b4&icon_color=ff69b4" alt="Personal Portfolio Website project" />
+</a>
+
+</div>
+
+### Personal Portfolio Website
+
+A personal portfolio website developed as part of my Week 1 internship assignment to showcase my profile, skills, interests, and project work.
+
+- 🌐 Personal profile and introduction
+- 💻 Skills and technical interests
+- 📂 Project showcase
+- 🎨 Responsive and simple portfolio design
+- 🛠️ Built using HTML and CSS
+
+## 📌 Featured Project
+
+<div align="center">
+
+<a href="https://github.com/barathkumar812/week-1-portfolio-assignment">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=barathkumar812&repo=week-1-portfolio-assignment&theme=radical&title_color=ff69b4&icon_color=ff69b4" alt="Personal Portfolio Website project" />
+</a>
+
+</div>
+
+### Personal Portfolio Website
+
+A personal portfolio website developed as part of my Week 1 internship assignment to showcase my profile, skills, interests, and project work.
+
+- 🌐 Personal profile and introduction
+- 💻 Skills and technical interests
+- 📂 Project showcase
+- 🎨 Responsive and simple portfolio design
+- 🛠️ Built using HTML and CSS
 
 ## 📈 GitHub Statistics
 

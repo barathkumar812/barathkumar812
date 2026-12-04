@@ -84,7 +84,7 @@
 ### AI Crowd Density Dashboard
 
 An AI-powered project focused on crowd density monitoring and anomaly detection.
-
+ 
 - 📊 Crowd density visualization
 - 🤖 AI-based crowd analysis
 - 🚨 Anomaly detection concept

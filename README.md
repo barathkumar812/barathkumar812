@@ -36,6 +36,7 @@
 - 🚀 Building practical projects to improve my skills
 - 🎯 Aspiring to become a Data Analyst and AI/ML Engineer while developing full-stack skills
 - 📫 Email: [bkbarath54@gmail.com](mailto:bkbarath54@gmail.com)
+- ☠️ Interested to solve Business Problems.
 
 </td>
 <td width="35%" align="center" valign="middle">

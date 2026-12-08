@@ -12,7 +12,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FF69B4&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;Learning+Data+Analytics+and+AI%2FML;Building+Projects+and+Improving+Every+Day" alt="Typing SVG" />
 </p>
 
-<p>
+<p> 
   <img src="https://komarev.com/ghpvc/?username=barathkumar812&label=Profile%20Views&color=ff69b4&style=flat" alt="Profile views" />
   <img src="https://img.shields.io/github/followers/barathkumar812?label=Followers&style=flat&color=ff69b4" alt="GitHub followers" />
 </p>
